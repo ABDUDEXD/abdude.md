@@ -1,0 +1,2 @@
+# abdude.md
+for claude
